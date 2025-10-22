@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "name": "PostCrossing Tab Sorter",
+  "version": "1.1",
+  "description": "Sort PostCrossing postcard tabs by their numeric ID (e.g. CL-34269). Includes hybrid search by country code.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "notifications"
+  ],
+  "browser_action": {
+    "default_title": "PostCrossing Tab Sorter",
+    "default_icon": {
+      "48": "icons/icon-48.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  }
+}

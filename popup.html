@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PostCrossing Tab Sorter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 230px;
+      padding: 10px;
+      background: #f8f9fa;
+    }
+    h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #333;
+      text-align: center;
+    }
+    input, button {
+      width: 100%;
+      padding: 6px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    #status {
+      font-size: 13px;
+      margin-top: 10px;
+      color: #333;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h3>Sort Postcards</h3>
+  <input id="filterTerm" type="text" placeholder="Filter by country (e.g., US)">
+  <button id="searchSortBtn">Search & Sort</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
